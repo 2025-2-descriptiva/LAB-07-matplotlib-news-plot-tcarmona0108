@@ -6,12 +6,7 @@ from homework import pregunta_01 as pregunta
 
 
 def test_01():
-    """Test homework"""
-
-    if os.path.exists("files/plots/news.png"):
-        os.remove("files/plots/news.png")
-        os.removedirs("files/plots")
+    """Test homework: si existe el archivo está  correcto, de lo contrario falla."""
 
     pregunta.pregunta_01()
-
-    assert os.path.exists("files/plots/news.png")
+    assert os.path.isfile("./files/plots/news.png")
